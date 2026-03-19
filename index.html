@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="game-wrapper">
+      <button id="theme-toggle" type="button" class="theme-toggle">Light Theme</button>
+      <div class="left-column">
+        <div class="scores">
+          <h1 id="score">000</h1>
+          <h1 id="highScore">000</h1>
+        </div>
+        <div class="board-shell">
+          <div class="game-border-1">
+              <div class="game-border-3">
+                <div id="game-board"></div>
+              </div>
+          </div>
+          <h1 id="instruction-text"></h1>
+          <img id="logo" src="snake-game-ai-gen.png" alt="snake-logo" />
+          <div class="player-controls">
+            <input
+              id="username"
+              type="text"
+              maxlength="16"
+              placeholder="Enter username"
+              autocomplete="off"
+            />
+            <button id="start-btn" type="button">Start</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="leaderboard-column">
+        <h2 class="leaderboard-title">Leaderboard</h2>
+        <aside class="leaderboard-panel">
+          <ol id="leaderboard-list"></ol>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>
